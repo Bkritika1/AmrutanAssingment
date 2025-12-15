@@ -1,0 +1,275 @@
+.ingredient-page {
+  background: #fff7e2;
+  padding: 30px 0;
+}
+.category-scroller{
+    display: none;
+}
+
+.ingredient-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+}
+
+/* Back Button */
+.back-btn {
+  background: transparent;
+  border: 1px solid #9bb18c;
+  color: #2f5d2f;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+/* Layout */
+.ingredient-top {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+/* Image Box */
+.ingredient-image-box {
+  background: #fde7c8;
+  padding: 30px;
+  border-radius: 16px;
+  width: 100%;
+}
+
+.ingredient-image-box img {
+  width: 260px;
+  display: block;
+}
+
+/* Content */
+.ingredient-content {
+  max-width: 600px;
+}
+
+.ingredient-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.ingredient-subtitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.ingredient-desc {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* Why Section */
+.why-title {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.why-list {
+  list-style: none;
+  padding: 0;
+}
+
+.why-list li {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.check {
+  color: #4c7c4c;
+  font-weight: bold;
+}
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 30px 0 16px;
+}
+
+/* PRAKRITI */
+.prakriti-row {
+  display: flex;
+  gap: 32px;
+}
+
+.prakriti-card {
+  text-align: center;
+}
+
+.prakriti-card img {
+  width: 70px;
+}
+
+/* BENEFITS */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.benefit-card {
+  display: flex;
+  gap: 12px;
+  background: #fde9cc;
+  padding: 14px;
+  border-radius: 10px;
+  align-items: center;
+}
+
+.benefit-card img {
+  width: 28px;
+}
+
+/* AYURVEDIC */
+.ayurvedic-row {
+  display: flex;
+  gap: 30px;
+  margin-top: 16px;
+}
+
+.ayurvedic-item {
+  text-align: center;
+  max-width: 150px;
+}
+
+.ayurvedic-item img {
+  width: 34px;
+  margin-bottom: 6px;
+}
+
+.ingredient-bottom {
+  display: flex;
+  margin-top: 30px;
+  justify-content: end
+  ;
+}
+
+.ingredient-spacer {
+  width: 320px; /* image + padding ke barabar */
+}
+
+.ingredient-right {
+  max-width: 620px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.extra-section {
+  margin-top: 28px;
+}
+
+.icon-row {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.icon-item {
+  text-align: center;
+  max-width: 120px;
+}
+
+.icon-item img {
+  width: 36px;
+  margin-bottom: 6px;
+}
+
+.icon-item p {
+  font-size: 13px;
+}
+
+.icon-item.circle img {
+  background: #eef4ea;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.plant-row {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.plant-item {
+  max-width: 180px;
+  text-align: center;
+}
+
+.plant-item img {
+  width: 34px;
+  margin-bottom: 6px;
+}
+
+.plant-item h4 {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.plant-item p {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.simple-text {
+  font-size: 14px;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .icon-row,
+  .plant-row {
+    justify-content: center;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .ingredient-bottom {
+    flex-direction: column;
+  }
+
+  .ingredient-spacer {
+    display: none;
+  }
+}
+
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .ayurvedic-row {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .ingredient-top {
+    flex-direction: column;
+  }
+
+  .ingredient-image-box img {
+    width: 100%;
+  }
+}
+
+

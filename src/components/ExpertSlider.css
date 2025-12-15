@@ -1,0 +1,166 @@
+.experts-section {
+  text-align: center;
+  padding: 80px 0;
+background: #fff;
+}
+
+.experts-title {
+  font-size: 24px;
+  margin-bottom: 50px;
+  font-weight: 600;
+}
+
+.slider-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.arrow-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  background: white;
+  font-size: 22px;
+  cursor: pointer;
+  position: relative;
+}
+
+.left-arrow {
+  margin-right: 20px;
+}
+
+.right-arrow {
+  margin-left: 20px;
+}
+
+.experts-slider {
+  display: flex;
+  gap: 40px;
+}
+
+.expert-card {
+  width: 260px;
+  background: #FAF5E5;
+  border-radius: 30px;
+  padding-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0px 4px 12px #00000010;
+}
+
+.expert-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-top: 20px;
+  object-fit: cover;
+}
+
+.rating-badge {
+  background: #000;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  position: absolute;
+  top: 125px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.expert-name {
+  margin-top: 30px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.expert-degree {
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.expert-exp,
+.expert-special {
+  color: #555;
+  font-size: 14px;
+}
+
+.session-btn {
+  width: 100%;
+  background: #2E6B41;
+  color: white;
+  border: none;
+  padding: 14px 0;
+  font-size: 16px;
+  border-radius: 0 0 30px 30px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.dots {
+  margin-top: 30px;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background: #ccc;
+  border-radius: 50%;
+  margin: 0 5px;
+}
+
+.dot.active {
+  background: #2E6B41;
+}
+
+.more-btn {
+  margin-top: 30px;
+  background: white;
+  padding: 12px 30px;
+  border: 1px solid #2E6B41;
+  color: #2E6B41;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+  .experts-section {
+    padding: 60px 10px;
+  }
+
+  .experts-title {
+    margin-bottom: 25px;
+  }
+
+  /* hide arrows */
+  .arrow-btn {
+    display: none;
+  }
+
+  /* slider behavior */
+  .experts-slider {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 16px;
+    padding: 10px 20px;
+  }
+
+  /* ONLY ONE CARD VISIBLE */
+  .expert-card {
+    min-width: 100%;
+    max-width: 100%;
+    scroll-snap-align: center;
+    margin: 0 auto;
+  }
+
+  .dots {
+    margin-top: 20px;
+  }
+}

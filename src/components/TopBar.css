@@ -1,0 +1,16 @@
+.topbar { background: #373636; color: #fff; font-size: 14px; }
+.topbar-inner{
+  max-width:1200px;margin:0 auto;padding:8px 16px;
+  display:flex;align-items:center; 
+     justify-content: right;
+    gap: 14rem;
+}
+.topbar-cta{
+  background:var(--accent);color:#fff;border:none;padding:8px 12px;border-radius:12px;
+  
+      width: 225px;
+
+}
+.topbar-inner span{
+  color: #D9D9D9;
+}
